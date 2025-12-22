@@ -1,6 +1,6 @@
-let counter=document.getElementById("count-all")
+let counter=document.getElementById("count-all");
 
-let seCounter=document.getElementById("previous")
+let seCounter=document.getElementById("previous");
 
 
 count=0;
@@ -25,9 +25,10 @@ function reset() {
     counter.textContent=count;
 }
 
-function save() {
+function save(){
+    let con=count+" - ";
+    seCounter.textContent+=con;
     count=0;
     counter.textContent=count;
-    let con=count+" - "
-    seCounter.textContent+=con;
+    
 }
