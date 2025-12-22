@@ -20,9 +20,38 @@
     border-radius: 15px;
     background-color: #23272a;
 }
-.small:has(main:hover){
-    width: 330px;
-    height: 500px;
+.invert{
+    display: block;
+    margin-left: 240px;
+    margin-top: -60px;
+    padding-bottom: 10px;
+    width: 60px;
+    
+}
+
+.theme-1{
+    color: white;
+}
+.theme-2{
+    color:gold;
+}
+.theme-3{
+    color: rgb(49, 255, 30);
+
+}
+.theme-4{
+    color: rgb(0, 0, 0);
+
+}
+
+.invert, .inv{
+    border-radius: 10px;
+    padding: 5px;
+    border: none;
+    background-color: #23272a;
+    color: white;
+    box-shadow: 1px 2px 10px rgb(15, 14, 14);
+    cursor: pointer;
 }
 .pass{
     font-size: 1rem;

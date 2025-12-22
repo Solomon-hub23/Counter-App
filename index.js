@@ -32,3 +32,14 @@ function save(){
     counter.textContent=count;
     
 }
+
+let col=document.getElementById("passengers")
+
+const themes=["theme-1","theme-2","theme-3","theme-4"];
+let currentTime=0;
+function invertColors(){
+    col.classList.remove(themes[currentTime]);
+    currentTime=(currentTime + 1)% themes.length;
+    col.classList.add(themes[currentTime]);
+ 
+}
