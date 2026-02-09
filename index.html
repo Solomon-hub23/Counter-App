@@ -4,19 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
     
 </head>
+
 <body>
 
-<div class="parent">
+ <div class="parent">
+   
     <div class="small">
+          <button class="emoji" >🌙</button>
         <div class="pass">
            <h2 id="passengers">PASSENGERS <br>ONBOARD</h2>
         </div>
-        <div class="invert">
-         <button class="inv" onclick="invertColors()">Click Me</button>
-        </div>
+        
         
        <div class="main">
         <p id="count-all">0</p>
@@ -30,16 +31,16 @@
        <div class="but2"> 
         <button id="reset" onclick="reset()">RESET</button>
         <br>
-        <button id="save" onclick="save()">SAVE</button>
+        <button id="save" onclick="saveButton()">SAVE</button>
        </div>
+
      <div class="previous">
        <P id="previous">Previous entries: </P>
      </div>
        
     </div>
-</div>
+ </div>
+ <script src="script.js"></script>
 
-
-
-<script src="index.js"></script>
+</body>
 </html>
